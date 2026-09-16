@@ -1,0 +1,74 @@
+{
+  "name": "pipeline_ingest_sales",
+  "properties": {
+    "description": "Ingests raw retail sales CSV into staging before the PySpark transform picks it up.",
+    "activities": [
+      {
+        "name": "CopySalesCsvToStaging",
+        "type": "Copy",
+        "typeProperties": {
+          "source": {
+            "type": "DelimitedTextSource",
+            "storeSettings": {
+              "type": "AzureBlobStorageReadSettings",
+              "recursive": false
+            }
+          },
+          "sink": {
+            "type": "DelimitedTextSink",
+            "storeSettings": {
+              "type": "AzureBlobStorageWriteSettings"
+            }
+          }
+        },
+        "inputs": [
+          {
+            "referenceName": "ds_sales_raw_csv",
+            "type": "DatasetReference"
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ds_sales_staging",
+            "type": "DatasetReference"
+          }
+        ]
+      },
+      {
+        "name": "ValidateRowCount",
+        "type": "Validation",
+        "dependsOn": [
+          {
+            "activity": "CopySalesCsvToStaging",
+            "dependencyConditions": ["Succeeded"]
+          }
+        ],
+        "typeProperties": {
+          "dataset": {
+            "referenceName": "ds_sales_staging",
+            "type": "DatasetReference"
+          },
+          "minimumSize": 1
+        }
+      },
+      {
+        "name": "TriggerPySparkTransform",
+        "type": "DatabricksNotebook",
+        "dependsOn": [
+          {
+            "activity": "ValidateRowCount",
+            "dependencyConditions": ["Succeeded"]
+          }
+        ],
+        "typeProperties": {
+          "notebookPath": "/Shared/pyspark/transform_sales",
+          "baseParameters": {
+            "input_path": "staging/sales_raw.csv",
+            "output_path": "warehouse/fact_sales"
+          }
+        }
+      }
+    ],
+    "annotations": ["capstone-training", "retail-sales"]
+  }
+}

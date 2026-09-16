@@ -1,0 +1,21 @@
+order_id,order_date,store_id,region,product_id,product_name,category,quantity,unit_price,customer_id
+1001,2026-01-05,S01,North,P100,Wireless Mouse,Electronics,2,19.99,C001
+1002,2026-01-05,S02,South,P101,Mechanical Keyboard,Electronics,1,79.99,C002
+1003,2026-01-06,S01,North,P102,USB-C Cable,Electronics,5,9.99,C003
+1004,2026-01-06,S03,East,P103,Desk Lamp,Home,1,24.50,C004
+1005,2026-01-07,S02,South,P100,Wireless Mouse,Electronics,3,19.99,C005
+1006,2026-01-07,S04,West,P104,Office Chair,Home,1,149.00,C006
+1007,2026-01-08,S01,North,P105,Notebook Pack,Stationery,10,4.25,C001
+1008,2026-01-08,S03,East,P101,Mechanical Keyboard,Electronics,1,79.99,C007
+1009,2026-01-09,S02,South,P106,Standing Desk,Home,1,299.99,C008
+1010,2026-01-09,S04,West,P102,USB-C Cable,Electronics,4,9.99,C009
+1011,2026-01-10,S01,North,P107,Whiteboard,Stationery,2,34.00,C010
+1012,2026-01-10,S03,East,P100,Wireless Mouse,Electronics,,19.99,C004
+1013,2026-01-11,S02,South,P108,Monitor Stand,Electronics,1,45.00,C002
+1014,2026-01-11,S04,West,P105,Notebook Pack,Stationery,6,4.25,C011
+1015,2026-01-12,S01,North,P103,Desk Lamp,Home,2,24.50,C003
+1016,2026-01-12,S02,South,P109,Bluetooth Speaker,Electronics,1,59.99,C012
+1017,2026-01-13,S03,East,P104,Office Chair,Home,1,149.00,C013
+1018,2026-01-13,S04,West,P100,Wireless Mouse,Electronics,2,19.99,C009
+1019,2026-01-14,S01,North,P110,Pen Set,Stationery,8,3.50,C014
+1020,2026-01-14,S02,South,P101,Mechanical Keyboard,Electronics,1,79.99,C015

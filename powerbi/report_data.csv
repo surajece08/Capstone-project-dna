@@ -1,0 +1,10 @@
+region,category,total_orders,total_quantity,total_revenue
+North,Electronics,3,9,269.86
+North,Home,1,2,49.00
+North,Stationery,3,20,101.50
+South,Electronics,4,6,306.95
+South,Home,1,1,299.99
+East,Electronics,1,1,79.99
+East,Home,2,2,173.50
+West,Electronics,2,6,49.97
+West,Home,1,1,149.00
