@@ -19,6 +19,9 @@ capstone-repo/
 No `CLAUDE.md` is checked in on purpose — Day 1's live demo generates it via
 `/init` in front of participants.
 
+## Prerequisites
+- Python 3.9 or later
+- Java 11 or later (required by PySpark)
 ## Running the transform
 ```
 pip install pyspark
