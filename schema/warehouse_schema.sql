@@ -32,3 +32,13 @@ CREATE TABLE fact_sales (
     FOREIGN KEY (product_id) REFERENCES dim_product(product_id),
     FOREIGN KEY (customer_id) REFERENCES dim_customer(customer_id)
 );
+
+CREATE TABLE dim_date (
+    date_key      INT           NOT NULL PRIMARY KEY,  -- yyyymmdd
+    full_date     DATE          NOT NULL,
+    year          SMALLINT      NOT NULL,
+    quarter       TINYINT       NOT NULL,
+    month         TINYINT       NOT NULL,
+    month_name    VARCHAR(10)   NOT NULL,
+    day_of_week   TINYINT       NOT NULL
+);
