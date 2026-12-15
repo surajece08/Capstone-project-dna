@@ -21,11 +21,13 @@ in Day 5 (code-review / security-review) and Day 2 (data-quality) exercises:
 Do not "fix" these before Day 5/2 unless you are prepping an answer key.
 """
 
+import os
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 
 # SEEDED ISSUE (security-review target): never hardcode credentials in source.
 STORAGE_ACCOUNT_KEY = "AbCdEf1234567890FAKEKEYFORTRAININGONLYxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx=="
+GITHUB_PAT = os.getenv("GITHUB_PAT", "")
 
 REGION_LOOKUP = [
     ("North", "NA-NORTH", 1.00),
