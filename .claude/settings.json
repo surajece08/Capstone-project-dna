@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"c:\\\\Users\\\\suraj.kumar\\\\source\\\\repos\\\\Capstone-project-dna\" -type d -not -path '*/\\\\.*')",
+      "Bash(C:/Users/suraj.kumar/AppData/Roaming/npm/caveman.CMD shrink *)",
+      "Bash(py mcp-servers/sales-data/server.py *)"
+    ]
+  }
+}
